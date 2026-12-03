@@ -35,3 +35,17 @@ targets:
       base:
         SWIFT_VERSION: 5.0
         GENERATE_INFOPLIST_FILE: YES
+  DemoUITests:
+    # Plays the demo for screen recording. Its own scheme, so Cmd-U doesn't run it.
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Demo/DemoUITests]
+    dependencies: [{ target: CharacterRigging }]
+    settings:
+      base:
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Demo:
+    build: { targets: { CharacterRigging: all, DemoUITests: [test] } }
+    test: { config: Debug, targets: [DemoUITests] }

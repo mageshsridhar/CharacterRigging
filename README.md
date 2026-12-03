@@ -66,11 +66,12 @@ App/
   Screens/      Main, Editor and Library
   Components/   Shared views and colors
   Resources/    head.riv, expressions.json and images
-  Support/      Info.plist and the privacy manifest
+  Support/      Info.plist, the privacy manifest and touch dots for recordings
 Tests/          Mirrors App
+Demo/           A UI test that plays the demo, and record.sh to record it
 rig/            The Rive source for the character
 design/         Reference art and the vector head
-docs/           Images for this README
+docs/           Images for this README and the full demo video
 project.yml     XcodeGen definition of the Xcode project
 ```
 
